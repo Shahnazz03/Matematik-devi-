@@ -1,0 +1,29 @@
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+int main() {
+    double a, b, c;
+    cout << "a, b, c degerlerini giriniz: ";
+    cin >> a >> b >> c;
+
+    double delta = b*b - 4*a*c;
+
+    if (delta < 0) {
+        cout << "Gercek kok yoktur." << endl;
+    }
+    else if (delta == 0) {
+        double x = -b / (2*a);
+        cout << "Tek gercek kok vardir: x = " << x << endl;
+    }
+    else {
+        double x1 = (-b + sqrt(delta)) / (2*a);
+        double x2 = (-b - sqrt(delta)) / (2*a);
+        cout << "Iki farkli gercek kok vardir:" << endl;
+        cout << "x1 = " << x1 << endl;
+        cout << "x2 = " << x2 << endl;
+    }
+
+    return 0;
+}
+
